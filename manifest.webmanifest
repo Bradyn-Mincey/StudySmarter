@@ -1,0 +1,10 @@
+{
+  "name": "StudySmarter",
+  "short_name": "StudySmarter",
+  "description": "Tasks, study plans, XP, timers, and spaced repetition.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4F46E5",
+  "icons": []
+}

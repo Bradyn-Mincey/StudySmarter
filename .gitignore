@@ -56,3 +56,15 @@ pytest_cache/
 # OS files
 .DS_Store
 Thumbs.db
+venv/
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+user_data/
+tasks.json
+studysmarter.db
+studysmarter.db-*
+studysmarter_data.backup.json*
+backups/
+node_modules/
+android/

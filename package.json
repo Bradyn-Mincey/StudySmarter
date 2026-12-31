@@ -1,0 +1,19 @@
+{
+  "name": "studysmarter-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android wrapper for the hosted StudySmarter Streamlit app",
+  "scripts": {
+    "configure": "node scripts/configure-capacitor.js",
+    "android:add": "npm run configure && npx cap add android",
+    "android:sync": "npm run configure && npx cap sync android",
+    "android:open": "npx cap open android",
+    "android:build": "npm run configure && npx cap sync android && cd android && gradlew.bat assembleDebug",
+    "android:release": "npm run configure && npx cap sync android && cd android && gradlew.bat assembleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/cli": "^8.0.0",
+    "@capacitor/core": "^8.0.0"
+  }
+}

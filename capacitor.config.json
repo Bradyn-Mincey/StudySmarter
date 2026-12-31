@@ -1,0 +1,12 @@
+{
+  "appId": "com.studysmarter.app",
+  "appName": "StudySmarter",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "url": "https://study.smarter.com/"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

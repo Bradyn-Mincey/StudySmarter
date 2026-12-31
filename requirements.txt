@@ -1,0 +1,5 @@
+streamlit==1.59.2
+cryptography>=46.0,<47
+pytest>=8.0,<9
+pytest-playwright>=0.7,<1
+pyinstaller>=6.0,<7
